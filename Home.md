@@ -1,1 +1,1 @@
-Instructiuni de folosire si instalare aplicatie
+Aceasta e pagina intiala
