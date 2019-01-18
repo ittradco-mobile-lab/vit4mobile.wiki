@@ -1,0 +1,5 @@
+-Use git clone or download the project <br>
+-Using a command prompt, go into the project location <br>
+-Run the command `npm install firebase @angular/fire -g` in order to install additional dependencies <br>
+-Run the command `ionic serve` <br>
+-Enjoy :)
