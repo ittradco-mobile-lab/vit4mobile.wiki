@@ -1,0 +1,3 @@
+-Added a Register Component
+-Added a Log In Component
+-Hello message added upon log in
